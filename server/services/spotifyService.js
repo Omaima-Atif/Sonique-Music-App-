@@ -1,5 +1,5 @@
 import axios from "axios";
-import { getSpotifyToken } from "./spotifyAuth.js";
+import { getSpotifyToken } from "./spotifyauth.js";
 
 export async function getAlbumsByMood(mood) {
     const token = await getSpotifyToken();
