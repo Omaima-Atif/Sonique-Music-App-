@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Top Artists</title>
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nosifer&family=Russo+One&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header">
+        <div class="heading">
+            <img id="head-img" src="/img/music.png" alt="Music Icon" />
+            <h1 id="main-head">SONIQUE</h1>
+        </div>
+
+        <div>
+            <button id="go-back" onclick="history.back()">Go Back</button>
+        </div>
+    </div>
+
+    <div class="body">
+        <div class="body-text">
+            <h1>
+                Top Artists By Popularity</h1>
+        </div>
+    </div>
+
+    <div class="grid">
+        <% artists.forEach(artist => { %>
+            <div class="album-card">
+                <img class="grid-img-artist" src="<%= artist.image %>" alt="<%= artist.artistName %>" />
+                <h3 className="album-name" style="color: white;">
+                    <%= artist.artistName %>
+
+
+
+                </h3>
+                <p className="artist-name" style="color: white;">
+                    Followers:
+                    <%= artist.totalFollowers %>
+                </p>
+                <p className="artist-name" style="color: white; ">
+                    Genres:
+                    <%= artist.artistGenres %>
+
+                </p>
+            </div>
+            <% }) %>
+    </div>
+</body>
+
+</html>

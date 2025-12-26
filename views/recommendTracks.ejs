@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Recommended Tracks</title>
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nosifer&family=Russo+One&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="rec-body-margin">
+    <div class="header">
+        <div class="heading">
+            <img id="head-img" src="/img/music.png" alt="Music Icon" />
+            <h1 id="main-head">SONIQUE</h1>
+        </div>
+
+        <div>
+            <button id="go-back" onclick="history.back()">Go Back</button>
+        </div>
+    </div>
+
+    <div class="body">
+        <div class="body-text">
+            <h1>
+                Top Recommended Tracks</h1>
+        </div>
+    </div>
+
+    <div class="grid">
+        <% tracks.forEach(track => { %>
+            <div class="album-card">
+                <img class="grid-img" src="<%= track.image %>" alt="<%= track.albumName %>" />
+                <h3 className="album-name" style="color: white; text-align: center;">
+
+                    <%= track.trackName %>
+
+
+                </h3>
+
+                <p style="color: white;text-align: center">
+                    Album:
+                    <%=track.albumName %>
+                </p>
+                <p className="artist-name" style="color: white;text-align: center; ">
+                    Artist:
+                    <%= track.artistName %>
+                </p>
+
+            </div>
+            <% }) %>
+    </div>
+</body>
+
+</html>

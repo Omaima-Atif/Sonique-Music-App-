@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        REcommendation Quiz</title>
+    <link rel="stylesheet" href="/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nosifer&family=Russo+One&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="rec-body-margin">
+    <div class="header">
+        <div class="heading">
+            <img id="head-img" src="/img/music.png" alt="Music Icon" />
+            <h1 id="main-head">SONIQUE</h1>
+        </div>
+
+        <div>
+            <button id="go-back" onclick="history.back()">Go Back</button>
+        </div>
+    </div>
+
+    <div class="quiz-card">
+
+        <div class="body-text">
+            <h1 class="quiz-title">
+                Recommendations For You</h1>
+        </div>
+    </div>
+
+    <form id="quiz-form">
+        <div class="quiz-progress">
+            <span>Question 1 of 4</span>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+
+
+        <div class="quiz-card">
+            <div class="body-text">
+                <h1 class="quiz-title">
+                    Question 01</h1>
+                <h2 class="quiz-question">How do you want the music to feel?</h2>
+
+
+
+
+                <div class="radio-group-container">
+                    <label class="radio-label">
+    <input type="radio" name="mood" value="happy" class="radio-input"  required />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Happy</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="mood" value="chill" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Chill</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="mood" value="sad" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Sad</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="mood" value="energetic" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Energetic</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="mood" value="dark" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Dark</span>
+  </label>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        </div>
+        <div class="quiz-card">
+            <div class="body-text">
+                <h1 class="quiz-title">
+                    Question 02</h1>
+                <h2 class="quiz-question">Pick a genre</h2>
+
+                <div class="radio-group-container">
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="pop" class="radio-input"  required />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Pop</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="indie" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Indie</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="r-n-b" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">R&B</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="rock" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Rock</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="hip-hop" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Hip-Hop</span>
+  </label>
+                    <label class="radio-label">
+    <input type="radio" name="genre" value="electronic" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Electronic</span>
+  </label>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+        <div class="quiz-card">
+            <div class="body-text">
+                <h1 class="quiz-title">
+                    Question 03</h1>
+                <h2 class="quiz-question">What do you want recommendations for?</h2>
+
+
+
+                <div class="radio-group-container">
+                    <label class="radio-label">
+    <input type="radio" name="typeTA" value="track" class="radio-input"  required />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Tracks</span>
+  </label>
+                    <label class="radio-label">
+    <input type="radio" name="typeTA" value="album" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Albums</span>
+  </label>
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="quiz-card">
+            <div class="body-text">
+                <h1 class="quiz-title">
+                    Question 04</h1>
+                <h2 class="quiz-question">Popular Or Hidden Gems</h2>
+
+
+
+                <div class="radio-group-container">
+                    <label class="radio-label">
+    <input type="radio" name="popularity" value="popular" class="radio-input" required />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Popular</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="popularity" value="mix" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Mix</span>
+  </label>
+
+                    <label class="radio-label">
+    <input type="radio" name="popularity" value="underrated" class="radio-input" />
+    <span class="radio-custom"></span>
+    <span class="radio-text">Underrated</span>
+  </label>
+
+
+
+
+                </div>
+            </div>
+        </div>
+        <div id="error-container"></div>
+
+
+
+
+        <button type="submit" id="submit-quiz" class="form-btn">Get Recommendations</button>
+    </form>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const quizForm = document.getElementById("quiz-form");
+            const progress = document.querySelector(".progress-fill");
+
+            // Create error container
+            let errorContainer = document.createElement("div");
+            errorContainer.id = "error-container";
+            errorContainer.style.marginTop = "10px";
+            let errorMsg = document.createElement("h2");
+            errorMsg.style.color = "red";
+            errorContainer.appendChild(errorMsg);
+            quizForm.insertBefore(errorContainer, quizForm.querySelector("#submit-quiz"));
+
+            // Update progress bar
+            function updateProgress() {
+                const totalQuestions = 4;
+                const answered = quizForm.querySelectorAll('input[type="radio"]:checked').length;
+                const percent = (answered / totalQuestions) * 100;
+                progress.style.width = percent + "%";
+            }
+
+            // Add event listener to all radios
+            const radios = quizForm.querySelectorAll("input[type='radio']");
+            radios.forEach(radio => radio.addEventListener("change", updateProgress));
+
+            // Handle form submit
+            quizForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const mood = quizForm.querySelector('input[name="mood"]:checked');
+                const genre = quizForm.querySelector('input[name="genre"]:checked');
+                const typeTA = quizForm.querySelector('input[name="typeTA"]:checked');
+                const popularity = quizForm.querySelector('input[name="popularity"]:checked');
+
+                if (!mood || !genre || !typeTA || !popularity) {
+                    errorMsg.textContent = "Please answer all questions before submitting!";
+                    return;
+                }
+
+                const data = {
+                    mood: mood.value,
+                    genre: genre.value,
+                    type: typeTA.value,
+                    popularity: popularity.value
+                };
+
+                console.log("Quiz data:", data);
+
+                // Redirect
+                window.location.href = "/preferences/recommendation?" + new URLSearchParams(data).toString();
+            });
+        });
+    </script>
+
+
+
+
+
+</body>
+
+</html>
