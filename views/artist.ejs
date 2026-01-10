@@ -36,18 +36,18 @@
         <% artists.forEach(artist => { %>
             <div class="album-card">
                 <img class="grid-img-artist" src="<%= artist.image %>" alt="<%= artist.artistName %>" />
-                <h3 className="album-name" style="color: white;">
+                <h3 class="album-name" style="color: white;">
                     <%= artist.artistName %>
 
 
 
                 </h3>
-                <p className="artist-name" style="color: white;">
+                <p class="artist-name" style="color: white;">
                     Followers:
                     <%= artist.totalFollowers %>
                 </p>
-                <p className="artist-name" style="color: white; ">
-                    Genres:
+                <p class="artist-name" style="color: white; ">
+                    Genre/s:
                     <%= artist.artistGenres %>
 
                 </p>

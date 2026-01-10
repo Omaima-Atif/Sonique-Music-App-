@@ -35,7 +35,7 @@
     <div class="grid">
         <%tracks.forEach(album => { %>
             <div class="album-card">
-                <a id="track.albumurl" class="album-link" href="/albumDetails/<%=album.albumId %>"><img class="grid-img" src="<%= album.image %>" alt="<%= album.albumName %>" />
+                <a id="track.albumurl" class="album-link" href="/albumDetails/<%=album.albumId %>"><img class="grid-img album-img" src="<%= album.image %>" alt="<%= album.albumName %>" />
          </a>
 
                 <h3 class="album-name" style="color: white;">
